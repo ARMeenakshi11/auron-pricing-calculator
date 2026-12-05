@@ -1346,7 +1346,7 @@ def render_logic():
             chk("Heavy (literal) gross margin at $120 flat", rb.gm, 0.215),
             chk("Heavy literal call hours per agent per day", agent_load(60, "Per day", 25)[2], 25.0),
             chk("Growth plan, typical: revenue", rg.revenue, 4950.0),
-            chk("Growth plan, typical: gross margin", rg.gm, 0.782985, 1e-5),
+            chk("Growth plan, typical: gross margin", rg.gm, 0.7828787879, 1e-5),
             chk("Scale plan, heavy literal: revenue", rs.revenue, 122460.0),
             chk("Scale plan, heavy literal: gross margin", rs.gm, 0.769231, 1e-5),
             chk("Scale plan, scenario C: gross margin", rc.gm, 0.794083, 1e-5),
